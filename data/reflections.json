@@ -1,7 +1,12 @@
 {
   "version": 1,
   "topics": {
-    "rhythm": "节奏 Rhythm"
+    "rhythm": "节奏 Rhythm",
+    "pitch": "音高与音阶 Pitch & Scale",
+    "harmony": "和声 Harmony",
+    "bass": "贝斯 Bass",
+    "melody": "旋律 Melody",
+    "structure": "结构 Structure"
   },
   "reflections": [
     {
@@ -19,6 +24,27 @@
       "topicIds": [],
       "title": "拼贴音乐的念头",
       "text": "拼贴画，我觉得很像。我查了下，有个流派就叫拼贴音乐。但是又不知道自己能创作出来什么。我想到的还有登登的声音，嘿嘿。我的小鹦鹉宝宝的叫声呀，还有来福妹妹的声音。流水声，一小段，可以怎么参与到音乐？"
+    },
+    {
+      "id": "2026-12-08-melody-01",
+      "date": "2026-12-08",
+      "topicIds": [
+        "melody"
+      ],
+      "title": "旋律的漂移",
+      "text": "这个好有意思，漂移。"
+    },
+    {
+      "id": "2026-12-08-arrangement-01",
+      "date": "2026-12-08",
+      "topicIds": [
+        "rhythm",
+        "bass",
+        "melody",
+        "harmony"
+      ],
+      "title": "多轨创作的第一次尝试",
+      "text": "前两个还行，旋律和和弦搞得好难听，听得头疼，不太对，噗。反正我觉得这个旋律和和弦目前不好听也正常，我没有积累多少知识。但是节奏和贝斯好像随便搞搞就可以很好听。当然也有可能是我天赋异禀，笑死我了。"
     }
   ]
 }
